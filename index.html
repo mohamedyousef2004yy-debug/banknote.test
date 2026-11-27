@@ -30,7 +30,7 @@ button{font-size:18px;padding:10px 18px;margin:6px}
 let model, webcam, n, running=false;
 async function load(){
   try{
-    model = await tmImage.load("https://mohamedyousef2004yy-debug.github.io/banknote.test/model.json%22,%22https://mohamedyousef2004yy-debug.github.io/banknote.test/metadata.json");
+  model = await tmImage.load("https://mohamedyousef2004yy-debug.github.io/banknote.test/model.json","https://mohamedyousef2004yy-debug.github.io/banknote.test/metadata.json");
     n = model.getTotalClasses();
     document.getElementById("status").textContent="الموديل جاهز";
   }catch(e){
